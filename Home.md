@@ -1,6 +1,7 @@
 Welcome to the InDUstrious wiki!
 
 # Roadmap
+* Support any screen size
 * Implement repeaters
 * Combined bar graphs for normal/overflows
 * Groupings for storage monitors with ability to re-order / hide
