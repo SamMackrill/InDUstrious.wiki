@@ -2,9 +2,9 @@
 * This is a temporary process before something friendlier is implemented
 * Edit the master programming board
 * Select the unit slot
-* Select to Start() filter
+* Select to start() filter
 * Paste in the cleartext code from here: [start.lua](https://github.com/SamMackrill/InDUstrious/blob/main/displaydriver/source/start.lua)
-* Navigate to the table formatting, will look like this: 
+* Navigate to the display formatting, will look like this: 
 ```lua
     if displayLow then
         local html=H.h1..H.d1..H.t2
@@ -39,3 +39,5 @@
 ```
 * Rearrange as required, order in code is as displayed
 * You can move the rows between displays by copying the lines to the appropriate if block
+* Apply changes
+* Restart the board
