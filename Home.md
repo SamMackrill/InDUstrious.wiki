@@ -1,5 +1,14 @@
 Welcome to the InDUstrious wiki!
 
+# Roadmap
+* Implement repeaters
+* Combined bar graphs for normal/overflows
+* Groupings for storage monitors with ability to re-order / hide
+* Seamless flow with vertical monitors
+* Alert settings (levels, type ignores)
+* Industry restart button
+* Industry locator button
+
 # FAQ
 * How do I [[rearrange the rows|Rearranging the Rows]]?
 * How do I rearrange the screens?
