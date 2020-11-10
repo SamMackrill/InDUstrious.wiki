@@ -1,7 +1,8 @@
 Welcome to the InDUstrious wiki!
 
 # Roadmap
-* Support any screen size
+* Support any screen size - DONE
+* Add more materials to track
 * Implement repeaters
 * Active Refiner indicators
 * Combined bar graphs for normal/overflows
