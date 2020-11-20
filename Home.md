@@ -1,7 +1,8 @@
 Welcome to the InDUstrious wiki!
 
 # Roadmap
-- [x] Support any screen size
+- [ ] Support any screen size
+  - [ ] Detect size and reconfigure to use real estate
 - [x] Implement repeaters
 - [x] Seamless flow with vertical monitors
 - [ ] Add more materials to track
